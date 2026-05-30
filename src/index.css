@@ -1,0 +1,209 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0f2c59;
+  --deep-navy: #0a1f3d;
+  --ivory: #f8f1e3;
+  --cream: #f5e9d3;
+  --beige: #e8d9c2;
+  --muted-gold: #c5a46e;
+  --gold: #b8976d;
+  --soft-gold: #d4b88a;
+  --text-dark: #1f2937;
+  --text-muted: #4b5563;
+  --border: #d4c3a3;
+}
+
+body {
+  font-family: 'Georgia', 'Playfair Display', Georgia, serif;
+  color: var(--text-dark);
+  background-color: var(--ivory);
+}
+
+/* Premium elegant typography */
+h1, h2, h3, .heading-serif {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* Subtle Islamic geometric pattern background */
+.pattern-bg {
+  background-image: 
+    linear-gradient(45deg, rgba(197, 164, 110, 0.04) 25%, transparent 25%) 0 0 / 40px 40px,
+    linear-gradient(-45deg, rgba(197, 164, 110, 0.04) 25%, transparent 25%) 0 20px / 40px 40px;
+  background-color: var(--ivory);
+}
+
+/* Elegant cards */
+.premium-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(15, 44, 89, 0.08);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.premium-card:hover {
+  box-shadow: 0 12px 30px rgba(15, 44, 89, 0.12);
+  transform: translateY(-2px);
+}
+
+/* Form inputs elegant */
+.elegant-input {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 16px;
+  font-size: 15px;
+  transition: all 0.2s ease;
+  color: var(--text-dark);
+}
+
+.elegant-input:focus {
+  outline: none;
+  border-color: var(--muted-gold);
+  box-shadow: 0 0 0 3px rgba(197, 164, 110, 0.1);
+}
+
+.elegant-input::placeholder {
+  color: #9ca3af;
+}
+
+/* Buttons */
+.btn-primary {
+  background: var(--navy);
+  color: white;
+  padding: 14px 32px;
+  border-radius: 9999px;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 15px;
+}
+
+.btn-primary:hover {
+  background: var(--deep-navy);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(15, 44, 89, 0.3);
+}
+
+.btn-gold {
+  background: var(--muted-gold);
+  color: var(--deep-navy);
+  padding: 14px 32px;
+  border-radius: 9999px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.btn-gold:hover {
+  background: var(--gold);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--navy);
+  color: var(--navy);
+  padding: 12px 28px;
+  border-radius: 9999px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background: var(--navy);
+  color: white;
+}
+
+/* Step progress */
+.step-dot {
+  width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.step-dot.active {
+  background: var(--muted-gold);
+  color: white;
+  box-shadow: 0 0 0 4px rgba(197, 164, 110, 0.2);
+}
+
+.step-dot.completed {
+  background: var(--navy);
+  color: white;
+}
+
+/* Accordion */
+.accordion-header {
+  transition: all 0.2s ease;
+}
+
+.accordion-header:hover {
+  background: var(--cream);
+}
+
+/* Dashboard table */
+.dashboard-table th {
+  background: var(--navy);
+  color: white;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-size: 12px;
+}
+
+.dashboard-table td {
+  border-bottom: 1px solid var(--border);
+}
+
+/* PDF Preview styles */
+.pdf-preview {
+  font-family: Georgia, serif;
+  background: white;
+  color: #1f2937;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+}
+
+.pdf-header {
+  background: linear-gradient(135deg, #0f2c59 0%, #1a3a6e 100%);
+  color: #c5a46e;
+}
+
+/* Privacy banner */
+.privacy-banner {
+  background: linear-gradient(90deg, var(--navy), var(--deep-navy));
+  color: var(--ivory);
+}
+
+/* Modal */
+.modal {
+  animation: modalEnter 0.2s cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@keyframes modalEnter {
+  from { opacity: 0; transform: translateY(20px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .premium-card {
+    border-radius: 12px;
+  }
+}
+
